@@ -1,20 +1,20 @@
 {
-  "name": "minisom",
-  "package": "MiniSom",
-  "version": "1.0.0",
-  "title": "مكتبة minisom — مكتبة minisom للغة APL للغة APL",
-  "description": "مكتبة minisom للغة APL. كلمات عربية للغة APL تلف حزمة minisom.",
-  "entry": "minisom_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "MiniSom"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "minisom"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-minisom"
+ "name": "minisom",
+ "package": "MiniSom",
+ "version": "1.0.0",
+ "title": "مكتبة minisom للغة APL",
+ "description": "مكتبة minisom للغة APL. كلمات عربية للغة APL تلف حزمة minisom.",
+ "entry": "minisom_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "MiniSom"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "minisom"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-minisom"
 }
